@@ -1,0 +1,17 @@
+{
+  "name": "ARCADE ZONE",
+  "short_name": "ARCADE ZONE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "arcade-assets/app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
